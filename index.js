@@ -6,7 +6,7 @@ const PORT = process.env.PORT || 3000;
 // Endpoint 1: raíz - mensaje de bienvenida con info del servidor
 app.get('/', (req, res) => {
   res.json({
-    mensaje: 'Backend de prueba corriendo correctamente hola que tal',
+    mensaje: 'Backend de prueba corriendo correctamente buenas tardes',
     curso: 'Infraestructura y Cómputo en la Nube',
     hora_servidor: new Date().toISOString()
   });
@@ -16,7 +16,7 @@ app.get('/', (req, res) => {
 app.get('/api/saludo/:nombre', (req, res) => {
   const { nombre } = req.params;
   res.json({
-    mensaje: `Hola, ${nombre}! Bienvenido a la práctica de Node.js bye`
+    mensaje: `Hola, ${nombre}! Bienvenido a la práctica de Node.js feliz navidad`
   });
 });
 
